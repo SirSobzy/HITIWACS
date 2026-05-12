@@ -30,9 +30,9 @@ def create_user(cnx, cursor, DB_NAME, username, password):
 
 def initialize_database():
     # Default database settings
-    DB_NAME = 'wvs_scanner'
-    DB_USER = 'wvs_user'
-    DB_PASS = 'wvs_password'
+    DB_NAME = 'iwacs_scanner'
+    DB_USER = 'iwacs_user'
+    DB_PASS = 'iwacs_password'
     
     # Connection settings
     config = {

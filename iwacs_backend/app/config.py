@@ -5,8 +5,8 @@ import urllib.parse
 
 class Config:
     # Database config
-    _db_password = urllib.parse.quote_plus("wvs_password")
-    SQLALCHEMY_DATABASE_URI = os.environ.get('DATABASE_URL') or f'mysql+pymysql://wvs_user:{_db_password}@localhost/wvs_scanner'
+    _db_password = urllib.parse.quote_plus("iwacs_password")
+    SQLALCHEMY_DATABASE_URI = os.environ.get('DATABASE_URL') or f'mysql+pymysql://iwacs_user:{_db_password}@localhost/iwacs_scanner'
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     
     # JWT config

@@ -27,9 +27,9 @@ class SiteBlocker:
         # MySQL database configuration
         self.db_config = {
             'host': 'localhost',
-            'user': 'wvs_user',
-            'password': 'wvs_password',
-            'database': 'wvs_scanner'
+            'user': 'iwacs_user',
+            'password': 'iwacs_password',
+            'database': 'iwacs_scanner'
         }
         
         # Cache for domains and settings
@@ -63,7 +63,7 @@ class SiteBlocker:
             try:
                 import urllib.parse
                 root_password = urllib.parse.unquote("@Changeme123")
-                root_config = {'host': 'localhost', 'user': 'root', 'password': root_password, 'database': 'wvs_scanner'}
+                root_config = {'host': 'localhost', 'user': 'root', 'password': root_password, 'database': 'iwacs_scanner'}
                 conn = mysql.connector.connect(**root_config)
                 conn.close()
                 self.db_config = root_config
