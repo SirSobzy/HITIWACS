@@ -1,0 +1,35 @@
+
+Frontend
+(base) PS C:\Users\Silver\Desktop\wvs_system> cd wvs
+(base) PS C:\Users\Silver\Desktop\wvs_system\wvs> bun run dev
+
+Backend API
+(base) PS C:\Users\Silver\Desktop\wvs_system> cd wvs_backend
+(base) PS C:\Users\Silver\Desktop\wvs_system\wvs_backend> python -m wsgi
+
+Reverse Proxy
+(base) PS C:\Users\Silver\Desktop\wvs_system> cd wvs_backend
+(base) PS C:\Users\Silver\Desktop\wvs_system\wvs_backend> mitmweb --set block_global=false --ssl-insecure -s site_blocker.py -p 8080
+Copy the address you're given and paste it to the librewolf
+
+
+Cron Job
+(base) PS C:\Users\Silver\Desktop\wvs_system> cd wvs_backend
+(base) PS C:\Users\Silver\Desktop\wvs_system\wvs_backend> python run_celery.py
+
+
+Malicious
+https://000000000a0uutlook.weebly.com/
+
+Safe site
+https://www.whatsapp.com/download
+
+Sql Injection testing
+http://localhost/web/
+admin password123 
+
+Valid SSL certificate check
+https://www.youtube.com/
+
+Invalid SSL
+https://expired.badssl.com/

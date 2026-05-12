@@ -1,0 +1,30 @@
+wvs_backend/app/model/*
+wvs_backend/app/__pycache__/*
+wvs_backend/__pycache__/*
+wvs_backend/app/routes/__pycache__/*
+wvs_backend/app/scanners/__pycache__/*
+wvs_backend/app/utils/__pycache__/*
+
+# Virtual Environments
+venv/
+wvs_backend/venv/
+.venv/
+env/
+
+# Logs
+*.log
+wvs_backend/*.log
+wvs/frontend_final.log
+
+# Node Modules
+node_modules/
+wvs/node_modules/
+
+# Local database/instance files
+wvs_backend/instance/
+wvs_backend/*.db
+wvs_backend/celerybeat-schedule*
+
+# OS Files
+.DS_Store
+Thumbs.db

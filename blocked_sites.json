@@ -1,0 +1,1 @@
+{"domains": ["malware.com", "phishing-site.org", "suspicious.net"], "patterns": [".*\\.suspicious\\.[a-z]+", "temporary-[0-9]+\\.scam"]}
