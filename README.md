@@ -61,3 +61,6 @@ The system is equipped with a master startup script for PowerShell:
 
 ## License
 This project is part of a Capstone Design Project at Harare Institute of Technology (HIT).
+
+Developed by **Solomon Tatenda**.
+
